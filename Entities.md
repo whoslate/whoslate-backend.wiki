@@ -20,5 +20,12 @@
 
 ### Attendance
 * attendanceId (unique)
+* time
 * classId (foreign key)
 * userId (foreign key)
+
+# Relations of Entities
+
+* ```User``` can create a ```Course```. 
+* ```Course``` can create many ```Class```.
+* ```User``` take ```Attendance``` to ```Class```. 
