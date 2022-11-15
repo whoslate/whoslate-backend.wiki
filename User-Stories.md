@@ -55,6 +55,7 @@ So that I will:
 * Scan the QR code
 * Sign up if you didn't
 * Click ```attend``` button. 
+
 After that, I attended the event. 
 
 ### 7. See who attended the event
