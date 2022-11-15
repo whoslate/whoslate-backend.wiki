@@ -1,31 +1,27 @@
 # Entities
 
 ### User
-* userId (unique)
-* phoneNumber (unique)
-* email (unique)
-* fullName
+* user_id (primary key)
+* phone_number
+* phone_country_code
+* password
+* full_name
+(phone_number and phone_country_code) would be unique
 
-### Course
-* courseId (unique)
-* courseName
-* admin (foreign key to User)
-* courseDesc
-
-### Class
-* classId (unique)
-* courseId (foreign key)
-* startTime
-* keyForAttendent
+### Event
+* event_id (primary key)
+* event_name
+* organizer_user_id (foreign key)
+* event_desc
+* start_time
+* key_for_attendee
 
 ### Attendance
-* attendanceId (unique)
+* attendance_id (primary key)
 * time
-* classId (foreign key)
-* userId (foreign key)
+* event_id (foreign key)
+* user_id (foreign key)
 
 # Relations of Entities
-
-* ```User``` can create a ```Course```. 
-* ```Course``` can create many ```Class```.
-* ```User``` take ```Attendance``` to ```Class```. 
+* ```User``` create\delete\update ```Event```
+* ```User``` attend ```Event``` by creating ```Attendance```
